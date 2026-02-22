@@ -92,7 +92,6 @@ export default function IntroScreen({ onStart }) {
           className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-fade-in"
           style={{ animationDelay: '1s', opacity: 0, animationFillMode: 'forwards' }}
         >
-          <span className="font-mono text-xs text-cream-muted opacity-40 tracking-widest">SCROLL</span>
           <div className="w-px h-8 bg-cream-muted opacity-20" />
         </div>
       </div>
